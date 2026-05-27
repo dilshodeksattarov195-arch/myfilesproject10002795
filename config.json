@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databaseuetch",
+        "uuid": 11574095,
+        "checksum": "m3et"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
